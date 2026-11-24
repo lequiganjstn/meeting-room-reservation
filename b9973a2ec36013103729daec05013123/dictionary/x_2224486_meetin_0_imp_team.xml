@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="43589e80c3fc9b103729daec05013185" extends="sys_import_set_row" label="MRRS - Team" max_length="40" name="x_2224486_meetin_0_imp_team" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Name" label="Name" max_length="40" name="u_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Department" label="Department" max_length="40" name="u_department" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Members" label="Members" max_length="88" name="u_members" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Team Lead" label="Team Lead" max_length="40" name="u_team_lead" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="2f085280c3fc9b103729daec050131ae" extends="sys_import_set_row" label="MRRS - Meeting Room" max_length="40" name="x_2224486_meetin_0_imp_meeting_room" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Accessibility" label="Accessibility" max_length="40" name="u_accessibility" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Seating Capacity" label="Seating Capacity" max_length="40" name="u_seating_capacity" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Name" label="Name" max_length="40" name="u_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=White Board and Markers" label="White Board and Markers" max_length="40" name="u_white_board_and_markers" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=TV Conference" label="TV Conference" max_length="40" name="u_tv_conference" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Projector" label="Projector" max_length="40" name="u_projector" type="string"/>
+    </element>
+</database>

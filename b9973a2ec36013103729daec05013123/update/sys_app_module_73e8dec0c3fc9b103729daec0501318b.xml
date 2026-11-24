@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Meeting Room Reservation">8a686be6c36c13103729daec05013145</application>
+        <assessment/>
+        <device_type/>
+        <filter table="sys_data_source">nameSTARTSWITHMRRS<item endquery="false" field="name" goto="false" newquery="false" operator="STARTSWITH" or="false" value="MRRS"/>
+        </filter>
+        <hint>Batch import data from Excel files</hint>
+        <homepage/>
+        <image/>
+        <karuna_route/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Import Data</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>sys_data_source</name>
+        <order>900</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>admin</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>steven_tampos</sys_created_by>
+        <sys_created_on>2026-11-22 03:18:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>73e8dec0c3fc9b103729daec0501318b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Import Data</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Meeting Room Reservation" source="x_2224486_meetin_0">b9973a2ec36013103729daec05013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Meeting Room Reservation">b9973a2ec36013103729daec05013123</sys_scope>
+        <sys_update_name>sys_app_module_73e8dec0c3fc9b103729daec0501318b</sys_update_name>
+        <sys_updated_by>steven_tampos</sys_updated_by>
+        <sys_updated_on>2026-11-22 03:18:44</sys_updated_on>
+        <timeline_page/>
+        <title>Import Data</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

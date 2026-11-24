@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege">
+    <sys_scope_privilege action="INSERT_OR_UPDATE">
+        <operation>execute</operation>
+        <source_scope display_value="Meeting Room Reservation">b9973a2ec36013103729daec05013123</source_scope>
+        <status>allowed</status>
+        <sys_class_name>sys_scope_privilege</sys_class_name>
+        <sys_created_by>steven_tampos</sys_created_by>
+        <sys_created_on>2026-11-22 03:19:02</sys_created_on>
+        <sys_id>a809d204c3fc9b103729daec05013169</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GlideRecordSecure.getValue</sys_name>
+        <sys_package display_value="Meeting Room Reservation" source="x_2224486_meetin_0">b9973a2ec36013103729daec05013123</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Meeting Room Reservation">b9973a2ec36013103729daec05013123</sys_scope>
+        <sys_update_name>sys_scope_privilege_a809d204c3fc9b103729daec05013169</sys_update_name>
+        <sys_updated_by>steven_tampos</sys_updated_by>
+        <sys_updated_on>2026-11-22 03:19:02</sys_updated_on>
+        <target_name>GlideRecordSecure.getValue</target_name>
+        <target_scope display_value="Global">global</target_scope>
+        <target_type>scriptable</target_type>
+    </sys_scope_privilege>
+</record_update>
