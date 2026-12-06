@@ -21,7 +21,189 @@
   };
 };]]></client_script>
         <controller_as>c</controller_as>
-        <css/>
+        <css>/* ===== MRRS look: paste the same block into all 4 widgets ===== */
+
+@keyframes mrrsFadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes mrrsSlideIn {
+  from { opacity: 0; transform: translateX(-14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---- Cards ---- */
+.panel.panel-default {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  font-family: 'Segoe UI', 'Trebuchet MS', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  box-shadow: 0 6px 24px rgba(79, 70, 229, 0.10);
+  animation: mrrsFadeUp 0.5s ease both;
+  transition: box-shadow 0.25s ease;
+}
+.panel.panel-default:hover {
+  box-shadow: 0 10px 32px rgba(79, 70, 229, 0.18);
+}
+.panel-heading {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  border: none;
+  padding: 18px 26px;
+}
+.panel-title {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.panel-body {
+  padding: 26px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #1f2937;
+  overflow-x: auto;
+}
+.panel-body p { font-size: 17px; color: #4b5563; }
+.panel-body small { font-size: 15px; }
+
+/* ---- Form labels and fields ---- */
+label {
+  display: block;
+  margin: 16px 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+}
+.form-control {
+  height: 48px;
+  padding: 10px 14px;
+  font-size: 17px;
+  color: #1f2937;
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.form-control:hover { border-color: #c7d2fe; }
+.form-control:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.18);
+  outline: none;
+}
+textarea.form-control { height: auto; min-height: 120px; }
+
+/* Record picker (presenter / attendees) */
+.select2-container .select2-choice,
+.select2-container-multi .select2-choices {
+  min-height: 48px;
+  font-size: 17px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+}
+.select2-container .select2-choice { line-height: 44px; height: 48px; }
+
+/* ---- Buttons and animations ---- */
+.btn {
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  letter-spacing: 0.2px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(79, 70, 229, 0.28); }
+.btn:active { transform: translateY(0) scale(0.96); box-shadow: none; }
+.btn:focus-visible { outline: 3px solid rgba(99, 102, 241, 0.45); outline-offset: 2px; }
+.btn-sm { padding: 8px 16px; font-size: 15px; }
+
+.btn-primary {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #ffffff;
+}
+.btn-primary:hover, .btn-primary:focus {
+  background: linear-gradient(135deg, #4338ca, #6d28d9);
+  color: #ffffff;
+}
+.btn-default {
+  background: #ffffff;
+  color: #4f46e5;
+  border-color: #c7d2fe;
+}
+.btn-default:hover, .btn-default:focus {
+  background: #eef2ff;
+  color: #3730a3;
+  border-color: #818cf8;
+}
+.btn-danger {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: #ffffff;
+}
+.btn-danger:hover, .btn-danger:focus {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(220, 38, 38, 0.30);
+}
+
+/* ---- Alerts ---- */
+.alert {
+  padding: 16px 20px;
+  font-size: 17px;
+  font-weight: 500;
+  border: none;
+  border-left: 6px solid;
+  border-radius: 12px;
+  animation: mrrsSlideIn 0.35s ease both;
+}
+.alert-danger  { background: #fef2f2; color: #991b1b; border-left-color: #ef4444; }
+.alert-success { background: #ecfdf5; color: #065f46; border-left-color: #10b981; }
+.alert-warning { background: #fffbeb; color: #92400e; border-left-color: #f59e0b; }
+
+/* ---- Tables ---- */
+.table { font-size: 16px; margin-bottom: 0; }
+.table &gt; thead &gt; tr &gt; th {
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 14px 16px;
+  border: none;
+}
+.table &gt; tbody &gt; tr &gt; td {
+  padding: 14px 16px;
+  vertical-align: middle;
+  border-top: 1px solid #eef0f6;
+}
+.table-bordered { border: none; }
+.table-bordered &gt; thead &gt; tr &gt; th,
+.table-bordered &gt; tbody &gt; tr &gt; td { border-left: none; border-right: none; }
+.table-striped &gt; tbody &gt; tr:nth-of-type(odd) { background: #fafaff; }
+.table &gt; tbody &gt; tr { transition: background 0.2s ease; }
+.table &gt; tbody &gt; tr:hover { background: #f1efff; }
+
+/* ---- Status pills ---- */
+.label {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 999px;
+  transition: transform 0.2s ease;
+}
+.label:hover { transform: scale(1.06); }
+.label-success { background: #10b981; }
+.label-danger  { background: #ef4444; }
+.label-info    { background: #0ea5e9; }
+
+/* ---- Accessibility: respect "reduce motion" ---- */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}</css>
         <data_table>sp_instance</data_table>
         <demo_data/>
         <description/>
@@ -72,14 +254,14 @@
         <sys_created_by>mauris_samson</sys_created_by>
         <sys_created_on>2026-11-21 06:27:20</sys_created_on>
         <sys_id>cd8a7d73c3ec1b103729daec050131d8</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>MRRS Report Issue</sys_name>
         <sys_package display_value="Meeting Room Reservation" source="x_2224486_meetin_0">b9973a2ec36013103729daec05013123</sys_package>
         <sys_policy/>
         <sys_scope display_value="Meeting Room Reservation">b9973a2ec36013103729daec05013123</sys_scope>
         <sys_update_name>sp_widget_cd8a7d73c3ec1b103729daec050131d8</sys_update_name>
         <sys_updated_by>mauris_samson</sys_updated_by>
-        <sys_updated_on>2026-11-21 06:28:17</sys_updated_on>
+        <sys_updated_on>2026-12-06 12:45:12</sys_updated_on>
         <template><![CDATA[<div class="panel panel-default">
   <div class="panel-heading">
     <h3 class="panel-title">Report a Meeting Room Issue</h3>
